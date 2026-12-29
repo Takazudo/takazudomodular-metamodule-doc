@@ -10,6 +10,7 @@ const config = {
   // Future flags
   future: {
     v4: true,
+    faster: false, // Keep the existing webpack build with Docusaurus 3.10.
   },
 
   // Set the production url of your site here
